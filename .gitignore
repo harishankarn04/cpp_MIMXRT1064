@@ -1,0 +1,30 @@
+# Build outputs
+Debug/
+Release/
+build/
+*.axf
+*.bin
+*.elf
+*.hex
+*.map
+*.lst
+*.o
+*.d
+*.su
+
+# IDE temporary/cache files (but keep project configs)
+.settings/
+.metadata/
+
+# Static Library
+*.a
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
